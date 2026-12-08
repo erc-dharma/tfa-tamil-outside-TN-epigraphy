@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_SQF.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Saint-André de la Réunion, Petit Bazar temple</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                    <persName ref="part:daca">
+                        <forename>Darlini</forename>
+                        <surname>Canabady Moutien</surname>
+                    </persName>
+                </respStmt>		
+            <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Aubervilliers</pubPlace>
+                <idno type="filename">DHARMA_INSTamilOutsideTN90003.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary>Two inscriptions, one in French, the other in Tamil, engraved on a slab dug out in December 2025 during road works in front of the Ti Bazar temple. Both inscriptions appear to attest to the patronage of the Ti Bazar temple by Govenden Ramassamy (in French) / Kōvintacāmi Rāmacāmi (in Tamil), in 1801 according to the French inscription.</summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>     
+                            <p>Tamil script. Distinction between between <foreign>o</foreign> and <foreign>ō</foreign>.</p>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+      </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2025-12-07">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    
+    <text xml:space="preserve">
+        
+        <body>
+            
+            <div type="edition">            	
+                
+                <div n="A" type="textpart" xml:lang="fra-Latn" rendition="class:undetermined maturity:undetermined"><head>1st inscription</head>
+                    <p>
+                        <lb n="1"/>GOVENDEN
+                        <lb n="2"/>RAM<unclear reason="eccentric_ductus">S</unclear>AMY
+                        <lb n="3"/>1901
+                    </p>
+                </div>
+                
+                <div n="B" type="textpart" xml:lang="tam-Latn" rendition="class:tamil maturity:vernacular"><head>2nd inscription</head>
+                    <p>
+                        <lb n="1"/>kōvintacāmi rāma
+                        <lb n="2"/>cāmi nāta <gap reason="lost" quantity="1" unit="character"/>
+                    </p>
+                </div>
+            </div>
+            
+            <div type="apparatus">
+                
+            </div>
+            
+            <div type="translation" resp="part:emfr">
+                <div n="A" type="textpart" xml:lang="fra-Latn" rendition="class:undetermined maturity:undetermined"><head>1st inscription</head>
+                    <p n="1-2">Govenden Ramassamy</p>
+                    <p n="3">1801</p>
+                </div>
+                <div n="B" type="textpart" xml:lang="tam-Latn" rendition="class:tamil maturity:vernacular"><head>2nd inscription</head>
+                    <p n="1-2">Kōvintacāmi Rāmacāmi Nāta <gap reason="lost"/></p>
+                </div>
+            </div>
+            
+            <div type="commentary">
+                <p>The Tamil inscription rotates on two sides of the slab. It was engraved after (weeks? months? years?) the French inscription.</p>
+                <p>A notarised deed of 1900 for the purchase of the land where the temple stands states: <quote>Les acquéreurs déclarent que les fonds qui ont servi à cette acquisition leur ayant été fournis par un grand nombre d’indiens de cette commune à l’effet d’installer sur ce terrain une sorte de lieu consacré aux cérémonies de leur culte, ils s’interdisent formellement et à tout jamais le droit d’aliéner ledit terrain.</quote> Govenden Ramassamy is not named among the buyers.</p>
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>This edition by Emmanuel Francis and Darlini Canabady Moutien, based on visual documentation on the internet.</p>
+                <p>See <ref target="https://www.facebook.com/100004525562385/posts/3283644768463010/?mibextid=rS40aB7S9Ucbxw6v">Michou Mhn facebook</ref> (accessed 08-12-2026), <ref target="https://la1ere.franceinfo.fr/reunion/saint-andre/une-stele-de-plus-de-100-ans-decouverte-lors-de-travaux-devant-le-temple-ti-bazar-a-saint-andre-1652483.html">Réunion la 1ère</ref> (13-12-2025, accessed 08-12-2026), <ref target="https://www.linfo.re/la-reunion/societe/une-stele-retrouvee-au-temple-ti-bazar-hommage-a-un-ancetre-de-la-famille-govindin-ramassamy">LINFO.RE</ref> (16-12-2025, accessed 08-12-2026).</p>
+                
+                <!--<listBibl type="primary">
+                    
+                    <bibl>
+                    <ptr target="bib:..."/>
+                    <citedRange unit="item">...</citedRange>
+                    </bibl>		
+                    
+                    </listBibl>-->
+                
+                <!--<listBibl type="secondary">
+                    
+                    </listBibl>-->
+            </div>
+        </body>
+    </text>
+</TEI>
